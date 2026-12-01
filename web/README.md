@@ -14,6 +14,10 @@ Then open <http://localhost:8000/>. No install or build step is required. Use an
 
 For hosting, publish the contents of `web/` as the static site document root. Ordinary HTTPS static hosting is sufficient; there is no server-side application, framework, CDN, or external runtime dependency.
 
+## GitHub Pages deployment
+
+The repository's `.github/workflows/pages.yml` deploys this directory to GitHub Pages whenever a change to `web/` reaches `main`. The public site is <https://shieldoftwo11.github.io/ToramBuilder/>. The Windows button uses the repository's latest full GitHub Release; upload `ToramBuildStudio_Windows_Download.zip` as the release asset with that exact filename.
+
 ## Generated game data
 
 `data/game_data.json` is generated from the project's catalogue and layout data. **Do not edit it by hand**: regenerate it with the project tooling so skill IDs, tree/name identities, links, source notes, and catalogue versions remain consistent. The website only reads this file and never adds, edits, moves, links, or deletes catalogue content.
