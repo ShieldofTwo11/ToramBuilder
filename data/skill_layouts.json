@@ -1,0 +1,7496 @@
+{
+ "Assassin_Skill": {
+  "nodes": [
+   {
+    "name": "Death Reception",
+    "col": 3,
+    "row": 6,
+    "how": "ocr",
+    "score": 0.86
+   },
+   {
+    "name": "Ays Assault Chase",
+    "col": 4,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.74
+   },
+   {
+    "name": "Serum",
+    "col": 1,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.53
+   },
+   {
+    "name": "Sicarius",
+    "col": 3,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.89
+   },
+   {
+    "name": "Venom Thief",
+    "col": 2,
+    "row": 6,
+    "how": "ocr",
+    "score": 0.81
+   },
+   {
+    "name": "Assassin Stab",
+    "col": 0,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Foresight",
+    "col": 2,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.78
+   },
+   {
+    "name": "Backstep",
+    "col": 1,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.76
+   },
+   {
+    "name": "Poison Master",
+    "col": 4,
+    "row": 6,
+    "how": "ocr",
+    "score": 0.84
+   },
+   {
+    "name": "Shadow Walk",
+    "col": 3,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.81
+   },
+   {
+    "name": "Secret Assassin",
+    "col": 4,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Arcane Strike",
+    "col": 2,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.81
+   },
+   {
+    "name": "Tat Evasion",
+    "col": 0,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.5
+   },
+   {
+    "name": "Venom Injection",
+    "col": 0,
+    "row": 6,
+    "how": "ocr",
+    "score": 0.97
+   },
+   {
+    "name": "Corrosive Poison",
+    "col": 1,
+    "row": 6,
+    "how": "ocr",
+    "score": 0.86
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Assassin Stab",
+    "child": "Backstep",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Backstep",
+    "child": "Sicarius",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Backstep",
+    "child": "Arcane Strike",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Arcane Strike",
+    "child": "Assassin Stab",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Arcane Strike",
+    "child": "Secret Assassin",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Secret Assassin",
+    "child": "Backstep",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Tat Evasion",
+    "child": "Serum",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Serum",
+    "child": "Foresight",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Foresight",
+    "child": "Shadow Walk",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Foresight",
+    "child": "Ays Assault Chase",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Shadow Walk",
+    "child": "Ays Assault Chase",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Venom Injection",
+    "child": "Corrosive Poison",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Corrosive Poison",
+    "child": "Venom Thief",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Venom Thief",
+    "child": "Death Reception",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Death Reception",
+    "child": "Poison Master",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 16
+ },
+ "Battle_Skill": {
+  "nodes": [
+   {
+    "name": "Super Grip",
+    "col": 4,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Intimidating Power",
+    "col": 3,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.69
+   },
+   {
+    "name": "Desperate Resist",
+    "col": 2,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Defense UP",
+    "col": 0,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Defense Mastery",
+    "col": 3,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Magic UP",
+    "col": 0,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Dodge UP",
+    "col": 1,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Attack UP",
+    "col": 0,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Increased Energy",
+    "col": 3,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.97
+   },
+   {
+    "name": "Spell Burst",
+    "col": 4,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.9
+   },
+   {
+    "name": "Concentrate",
+    "col": 1,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Whack",
+    "col": 1,
+    "row": 2,
+    "how": "icon",
+    "score": 0.85
+   },
+   {
+    "name": "Critical UP",
+    "col": 2,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.77
+   },
+   {
+    "name": "Accuracy UP",
+    "col": 2,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Secret Chase Attack",
+    "col": 4,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.81
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Magic UP",
+    "child": "Concentrate",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Concentrate",
+    "child": "Desperate Resist",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Desperate Resist",
+    "child": "Increased Energy",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Increased Energy",
+    "child": "Spell Burst",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Attack UP",
+    "child": "Whack",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Whack",
+    "child": "Critical UP",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Critical UP",
+    "child": "Intimidating Power",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Intimidating Power",
+    "child": "Secret Chase Attack",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Defense UP",
+    "child": "Dodge UP",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Dodge UP",
+    "child": "Accuracy UP",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Accuracy UP",
+    "child": "Defense Mastery",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Defense Mastery",
+    "child": "Super Grip",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 16
+ },
+ "Blade_Skill": {
+  "nodes": [
+   {
+    "name": "Ogre Slash",
+    "col": 5,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Hammer Slam",
+    "col": 0,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Cleaving Attack",
+    "col": 2,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Shut-Out",
+    "col": 6,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Sword Tempest",
+    "col": 3,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.79
+   },
+   {
+    "name": "Garde Blade",
+    "col": 4,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Buster Blade",
+    "col": 4,
+    "row": 5,
+    "how": "ocr",
+    "score": 0.73
+   },
+   {
+    "name": "Hard Hit",
+    "col": 0,
+    "row": 3,
+    "how": "ocr",
+    "score": 0.67
+   },
+   {
+    "name": "Astute",
+    "col": 1,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Sonic Blade",
+    "col": 1,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.56
+   },
+   {
+    "name": "Storm Blaze",
+    "col": 3,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Rampage",
+    "col": 3,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Sword Mastery",
+    "col": 0,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Trigger Slash",
+    "col": 2,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Spiral Air",
+    "col": 2,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.64
+   },
+   {
+    "name": "Quick Slash",
+    "col": 1,
+    "row": 6,
+    "how": "ocr",
+    "score": 0.92
+   },
+   {
+    "name": "Aura Blade",
+    "col": 5,
+    "row": 5,
+    "how": "ocr",
+    "score": 0.74
+   },
+   {
+    "name": "Lunar Slash",
+    "col": 5,
+    "row": 3,
+    "how": "ocr",
+    "score": 0.81
+   },
+   {
+    "name": "Meteor Breaker",
+    "col": 4,
+    "row": 3,
+    "how": "ocr",
+    "score": 0.9
+   },
+   {
+    "name": "Sword Techniques",
+    "col": 2,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "War Cry",
+    "col": 3,
+    "row": 7,
+    "how": "ocr",
+    "score": 0.88
+   },
+   {
+    "name": "Swift Attack",
+    "col": 3,
+    "row": 9,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Gladiate",
+    "col": 5,
+    "row": 7,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Berserk",
+    "col": 4,
+    "row": 7,
+    "how": "ocr",
+    "score": 1.0
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Hammer Slam",
+    "child": "Cleaving Attack",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Cleaving Attack",
+    "child": "Storm Blaze",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Storm Blaze",
+    "child": "Garde Blade",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Garde Blade",
+    "child": "Ogre Slash",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Ogre Slash",
+    "child": "Rampage",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Ogre Slash",
+    "child": "Shut-Out",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Ogre Slash",
+    "child": "Lunar Slash",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Astute",
+    "child": "Trigger Slash",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Trigger Slash",
+    "child": "Rampage",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Trigger Slash",
+    "child": "Meteor Breaker",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Rampage",
+    "child": "Shut-Out",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Hard Hit",
+    "child": "Astute",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Hard Hit",
+    "child": "Sonic Blade",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Meteor Breaker",
+    "child": "Shut-Out",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Meteor Breaker",
+    "child": "Lunar Slash",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Lunar Slash",
+    "child": "Rampage",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Lunar Slash",
+    "child": "Shut-Out",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Lunar Slash",
+    "child": "Aura Blade",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Sonic Blade",
+    "child": "Spiral Air",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Spiral Air",
+    "child": "Meteor Breaker",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Spiral Air",
+    "child": "Sword Tempest",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Spiral Air",
+    "child": "Buster Blade",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Buster Blade",
+    "child": "Aura Blade",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Aura Blade",
+    "child": "Gladiate",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Sword Mastery",
+    "child": "Quick Slash",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Quick Slash",
+    "child": "Sword Techniques",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Quick Slash",
+    "child": "War Cry",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Sword Techniques",
+    "child": "Buster Blade",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "War Cry",
+    "child": "Berserk",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Berserk",
+    "child": "Gladiate",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 26
+ },
+ "Crusher_Skill": {
+  "nodes": [
+   {
+    "name": "Forefist Punch",
+    "col": 0,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Goliath Punch",
+    "col": 1,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Terrablast",
+    "col": 3,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Combination",
+    "col": 1,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.81
+   },
+   {
+    "name": "Annihilator",
+    "col": 2,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "God Hand",
+    "col": 2,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Geyser Kick",
+    "col": 3,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Divine Rigid Body",
+    "col": 3,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Breathwork",
+    "col": 0,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.67
+   },
+   {
+    "name": "Floating Kick",
+    "col": 1,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Forefist Punch",
+    "child": "Goliath Punch",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Goliath Punch",
+    "child": "God Hand",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Goliath Punch",
+    "child": "Divine Rigid Body",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "God Hand",
+    "child": "Divine Rigid Body",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": true
+   },
+   {
+    "parent": "Breathwork",
+    "child": "Floating Kick",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Breathwork",
+    "child": "Combination",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Floating Kick",
+    "child": "Geyser Kick",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Combination",
+    "child": "Annihilator",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Annihilator",
+    "child": "Terrablast",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 11
+ },
+ "Dagger_Skill": {
+  "nodes": [
+   {
+    "name": "Gatling Knife",
+    "col": 2,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.74
+   },
+   {
+    "name": "Flincher Knife",
+    "col": 3,
+    "row": 6,
+    "how": "ocr",
+    "score": 0.85
+   },
+   {
+    "name": "Double Stab",
+    "col": 2,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.81
+   },
+   {
+    "name": "Intensive Knife",
+    "col": 1,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.82
+   },
+   {
+    "name": "Poison Dagger",
+    "col": 1,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.84
+   },
+   {
+    "name": "Rolling Bite",
+    "col": 4,
+    "row": 6,
+    "how": "ocr",
+    "score": 0.83
+   },
+   {
+    "name": "Amazing Throw",
+    "col": 3,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.84
+   },
+   {
+    "name": "Mail Breaker",
+    "col": 3,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.88
+   },
+   {
+    "name": "Hidden Arm",
+    "col": 0,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Spike Dart",
+    "col": 1,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.71
+   },
+   {
+    "name": "Knife Combat",
+    "col": 2,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Throwing Knife",
+    "col": 0,
+    "row": 1,
+    "how": "ocr",
+    "score": 0.74
+   },
+   {
+    "name": "Mad Dagger",
+    "col": 4,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.71
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Spike Dart",
+    "child": "Gatling Knife",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Gatling Knife",
+    "child": "Amazing Throw",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Mad Dagger",
+    "child": "Amazing Throw",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Throwing Knife",
+    "child": "Spike Dart",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Throwing Knife",
+    "child": "Poison Dagger",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Poison Dagger",
+    "child": "Double Stab",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Hidden Arm",
+    "child": "Intensive Knife",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Intensive Knife",
+    "child": "Mail Breaker",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Intensive Knife",
+    "child": "Knife Combat",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Knife Combat",
+    "child": "Flincher Knife",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Flincher Knife",
+    "child": "Rolling Bite",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 14
+ },
+ "Dark_Power_Skill": {
+  "nodes": [
+   {
+    "name": "Sacrifice",
+    "col": 0,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Black Flame Evil Eye",
+    "col": 2,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.97
+   },
+   {
+    "name": "Demon Claw",
+    "col": 1,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Intimidating Evil Eye",
+    "col": 0,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.95
+   },
+   {
+    "name": "En. Bloody Bite",
+    "col": 0,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.85
+   },
+   {
+    "name": "Dark Stinger",
+    "col": 1,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Red Tear",
+    "col": 2,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Chaotic Evil Eye",
+    "col": 3,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.97
+   },
+   {
+    "name": "Bewitching Evil Eye",
+    "col": 1,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.97
+   },
+   {
+    "name": "Eternal Nightmare",
+    "col": 3,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.97
+   },
+   {
+    "name": "Regretless",
+    "col": 2,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Soul Hunter",
+    "col": 3,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.95
+   }
+  ],
+  "edges": [
+   {
+    "parent": "En. Bloody Bite",
+    "child": "Dark Stinger",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Dark Stinger",
+    "child": "Red Tear",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Red Tear",
+    "child": "Soul Hunter",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Sacrifice",
+    "child": "Demon Claw",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Demon Claw",
+    "child": "Regretless",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Regretless",
+    "child": "Eternal Nightmare",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Intimidating Evil Eye",
+    "child": "Bewitching Evil Eye",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Bewitching Evil Eye",
+    "child": "Black Flame Evil Eye",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Black Flame Evil Eye",
+    "child": "Chaotic Evil Eye",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 13
+ },
+ "Dual_Sword_Skill": {
+  "nodes": [
+   {
+    "name": "Reflex",
+    "col": 1,
+    "row": 5,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Twin Slash",
+    "col": 1,
+    "row": 1,
+    "how": "ocr",
+    "score": 0.91
+   },
+   {
+    "name": "Dual Sword Mastery",
+    "col": 0,
+    "row": 1,
+    "how": "ocr",
+    "score": 0.97
+   },
+   {
+    "name": "Cross Parry",
+    "col": 1,
+    "row": 3,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Charging Slash",
+    "col": 2,
+    "row": 3,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Shining Cross",
+    "col": 4,
+    "row": 3,
+    "how": "ocr",
+    "score": 0.87
+   },
+   {
+    "name": "Twin Buster Blade",
+    "col": 5,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.69
+   },
+   {
+    "name": "Storm Reaper",
+    "col": 4,
+    "row": 5,
+    "how": "ocr",
+    "score": 0.86
+   },
+   {
+    "name": "Shadowstep",
+    "col": 3,
+    "row": 3,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Godspeed",
+    "col": 2,
+    "row": 7,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Lunar Misfortune",
+    "col": 5,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Aerial Cut",
+    "col": 5,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.95
+   },
+   {
+    "name": "Flash Blast",
+    "col": 3,
+    "row": 5,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Spinning Slash",
+    "col": 2,
+    "row": 1,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Phantom Slash",
+    "col": 3,
+    "row": 1,
+    "how": "ocr",
+    "score": 0.93
+   },
+   {
+    "name": "Dual Sword Control",
+    "col": 1,
+    "row": 7,
+    "how": "ocr",
+    "score": 0.94
+   },
+   {
+    "name": "Horizon Cut",
+    "col": 5,
+    "row": 9,
+    "how": "ocr",
+    "score": 0.73
+   },
+   {
+    "name": "Saber Aura",
+    "col": 4,
+    "row": 7,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Crescent Saber",
+    "col": 5,
+    "row": 7,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Sting Blade",
+    "col": 6,
+    "row": 8,
+    "how": "ocr",
+    "score": 0.83
+   },
+   {
+    "name": "Aerial Slay",
+    "col": 4,
+    "row": 9,
+    "how": "ocr",
+    "score": 0.95
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Dual Sword Mastery",
+    "child": "Twin Slash",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Dual Sword Mastery",
+    "child": "Cross Parry",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Dual Sword Mastery",
+    "child": "Reflex",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Dual Sword Mastery",
+    "child": "Dual Sword Control",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Twin Slash",
+    "child": "Spinning Slash",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Spinning Slash",
+    "child": "Aerial Cut",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Spinning Slash",
+    "child": "Phantom Slash",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Phantom Slash",
+    "child": "Aerial Cut",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Cross Parry",
+    "child": "Charging Slash",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Charging Slash",
+    "child": "Shadowstep",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Shadowstep",
+    "child": "Shining Cross",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Shining Cross",
+    "child": "Lunar Misfortune",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Shining Cross",
+    "child": "Twin Buster Blade",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Reflex",
+    "child": "Flash Blast",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Flash Blast",
+    "child": "Storm Reaper",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Dual Sword Control",
+    "child": "Godspeed",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Godspeed",
+    "child": "Saber Aura",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Godspeed",
+    "child": "Aerial Slay",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Saber Aura",
+    "child": "Crescent Saber",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Aerial Slay",
+    "child": "Sting Blade",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Aerial Slay",
+    "child": "Horizon Cut",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 23
+ },
+ "Golem_Skill": {
+  "nodes": [
+   {
+    "name": "Golem Call",
+    "col": 0,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.89
+   },
+   {
+    "name": "Flash Grenade",
+    "col": 2,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Speed Boost",
+    "col": 2,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Shield Boost",
+    "col": 2,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Neo Lancer",
+    "col": 1,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Attack Boost",
+    "col": 2,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Magic Grenade",
+    "col": 0,
+    "row": 7,
+    "how": "ocr",
+    "score": 0.79
+   },
+   {
+    "name": "Neo Buster",
+    "col": 1,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Neo Shielder",
+    "col": 1,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Frost Grenade",
+    "col": 1,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Barrier Upgrade",
+    "col": 2,
+    "row": 8,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Barrier Screen",
+    "col": 1,
+    "row": 8,
+    "how": "ocr",
+    "score": 0.87
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Neo Lancer",
+    "child": "Attack Boost",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Golem Call",
+    "child": "Neo Lancer",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Golem Call",
+    "child": "Neo Shielder",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Golem Call",
+    "child": "Neo Buster",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Neo Shielder",
+    "child": "Shield Boost",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Neo Buster",
+    "child": "Speed Boost",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Frost Grenade",
+    "child": "Flash Grenade",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Magic Grenade",
+    "child": "Frost Grenade",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Magic Grenade",
+    "child": "Barrier Upgrade",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Barrier Screen",
+    "child": "Barrier Upgrade",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": true
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 14
+ },
+ "Guard_Skill": {
+  "nodes": [
+   {
+    "name": "Heavy Armor Mastery",
+    "col": 0,
+    "row": 1,
+    "how": "ocr",
+    "score": 0.92
+   },
+   {
+    "name": "Physical Guard",
+    "col": 2,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.96
+   },
+   {
+    "name": "Mirage Evasion",
+    "col": 2,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.74
+   },
+   {
+    "name": "Advanced Evasion",
+    "col": 1,
+    "row": 3,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Advanced Guard",
+    "col": 1,
+    "row": 1,
+    "how": "ocr",
+    "score": 0.7
+   },
+   {
+    "name": "Light Armor Mastery",
+    "col": 0,
+    "row": 3,
+    "how": "ocr",
+    "score": 1.0
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Heavy Armor Mastery",
+    "child": "Physical Guard",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Heavy Armor Mastery",
+    "child": "Advanced Guard",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Light Armor Mastery",
+    "child": "Advanced Evasion",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Light Armor Mastery",
+    "child": "Mirage Evasion",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "elbow",
+    "direction_conflict": false
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 7
+ },
+ "Halberd_Skill": {
+  "nodes": [
+   {
+    "name": "Dragon Tooth",
+    "col": 4,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Deadly Spear",
+    "col": 1,
+    "row": 3,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Strike Stab",
+    "col": 3,
+    "row": 3,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Draconic Charge",
+    "col": 5,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Infinite Dimension",
+    "col": 5,
+    "row": 3,
+    "how": "ocr",
+    "score": 0.97
+   },
+   {
+    "name": "Dragon Tail",
+    "col": 2,
+    "row": 1,
+    "how": "ocr",
+    "score": 0.95
+   },
+   {
+    "name": "Cannon Spear",
+    "col": 1,
+    "row": 1,
+    "how": "ocr",
+    "score": 0.92
+   },
+   {
+    "name": "Flash Stab",
+    "col": 0,
+    "row": 1,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Dive Impact",
+    "col": 3,
+    "row": 1,
+    "how": "ocr",
+    "score": 0.67
+   },
+   {
+    "name": "Chronos Drive",
+    "col": 4,
+    "row": 3,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Punish Ray",
+    "col": 2,
+    "row": 5,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Blitz Spike",
+    "col": 3,
+    "row": 5,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Ithe Lightning Hail",
+    "col": 4,
+    "row": 5,
+    "how": "ocr",
+    "score": 0.81
+   },
+   {
+    "name": "Thor's Hammer",
+    "col": 5,
+    "row": 5,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Critical Spear",
+    "col": 3,
+    "row": 7,
+    "how": "ocr",
+    "score": 0.96
+   },
+   {
+    "name": "War Cry of Struggle",
+    "col": 2,
+    "row": 9,
+    "how": "ocr",
+    "score": 0.9
+   },
+   {
+    "name": "CAN Quick Aura",
+    "col": 0,
+    "row": 9,
+    "how": "ocr",
+    "score": 0.69
+   },
+   {
+    "name": "Tornado Lance",
+    "col": 5,
+    "row": 7,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Almighty Wield",
+    "col": 5,
+    "row": 9,
+    "how": "ocr",
+    "score": 0.74
+   },
+   {
+    "name": "Buster Lance",
+    "col": 3,
+    "row": 10,
+    "how": "ocr",
+    "score": 0.65
+   },
+   {
+    "name": "Halberd Mastery",
+    "col": 0,
+    "row": 7,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Godspeed Wield",
+    "col": 4,
+    "row": 9,
+    "how": "ocr",
+    "score": 1.0
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Dragon Tooth",
+    "child": "Draconic Charge",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Flash Stab",
+    "child": "Cannon Spear",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Flash Stab",
+    "child": "Deadly Spear",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Cannon Spear",
+    "child": "Dragon Tail",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Dragon Tail",
+    "child": "Dragon Tooth",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Dragon Tail",
+    "child": "Dive Impact",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Deadly Spear",
+    "child": "Strike Stab",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Deadly Spear",
+    "child": "Punish Ray",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Strike Stab",
+    "child": "Chronos Drive",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Chronos Drive",
+    "child": "Infinite Dimension",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Punish Ray",
+    "child": "Blitz Spike",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Blitz Spike",
+    "child": "Ithe Lightning Hail",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Ithe Lightning Hail",
+    "child": "Thor's Hammer",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Halberd Mastery",
+    "child": "Critical Spear",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Critical Spear",
+    "child": "Tornado Lance",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "CAN Quick Aura",
+    "child": "War Cry of Struggle",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "War Cry of Struggle",
+    "child": "Godspeed Wield",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "War Cry of Struggle",
+    "child": "Almighty Wield",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Godspeed Wield",
+    "child": "Almighty Wield",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": true
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 24
+ },
+ "Hunter_Skill": {
+  "nodes": [
+   {
+    "name": "Land Mine",
+    "col": 2,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.78
+   },
+   {
+    "name": "Kick",
+    "col": 0,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Vertical Air",
+    "col": 3,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.76
+   },
+   {
+    "name": "Sunrise Arrow",
+    "col": 1,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Magic Arrow",
+    "col": 2,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Satellite Arrow",
+    "col": 3,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Hunter Bowgun",
+    "col": 2,
+    "row": 6,
+    "how": "ocr",
+    "score": 0.84
+   },
+   {
+    "name": "Dark Trap",
+    "col": 3,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.75
+   },
+   {
+    "name": "Focus",
+    "col": 4,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Camouflage",
+    "col": 4,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Homing Shot",
+    "col": 0,
+    "row": 5,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Multiple Hunt",
+    "col": 3,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Bear Trap",
+    "col": 1,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.67
+   },
+   {
+    "name": "Cyclon Arrow",
+    "col": 2,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Detection",
+    "col": 1,
+    "row": 5,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Hunter Knowledge",
+    "col": 4,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Sleep Trap",
+    "col": 0,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.77
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Kick",
+    "child": "Sunrise Arrow",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Sunrise Arrow",
+    "child": "Magic Arrow",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Magic Arrow",
+    "child": "Satellite Arrow",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Satellite Arrow",
+    "child": "Focus",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Sleep Trap",
+    "child": "Bear Trap",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Bear Trap",
+    "child": "Land Mine",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Land Mine",
+    "child": "Dark Trap",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Dark Trap",
+    "child": "Camouflage",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Cyclon Arrow",
+    "child": "Vertical Air",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Homing Shot",
+    "child": "Detection",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Detection",
+    "child": "Cyclon Arrow",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Detection",
+    "child": "Hunter Bowgun",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Hunter Bowgun",
+    "child": "Multiple Hunt",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Multiple Hunt",
+    "child": "Hunter Knowledge",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 18
+ },
+ "Knight_Skill": {
+  "nodes": [
+   {
+    "name": "Aftershield",
+    "col": 4,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Binding Strike",
+    "col": 2,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Rage Sword",
+    "col": 1,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Blink Sword",
+    "col": 4,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Assault Attack",
+    "col": 0,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Parry",
+    "col": 1,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Defense",
+    "col": 2,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.88
+   },
+   {
+    "name": "Knight Will",
+    "col": 3,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.9
+   },
+   {
+    "name": "Fareth",
+    "col": 3,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Knight's Remedy",
+    "col": 3,
+    "row": 5,
+    "how": "ocr",
+    "score": 0.91
+   },
+   {
+    "name": "Knight Pledge",
+    "col": 4,
+    "row": 5,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Vii Provoke",
+    "col": 0,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.78
+   },
+   {
+    "name": "Revenir",
+    "col": 2,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.93
+   },
+   {
+    "name": "Knight's Stance",
+    "col": 0,
+    "row": 5,
+    "how": "ocr",
+    "score": 0.86
+   },
+   {
+    "name": "Sonic Thrust",
+    "col": 1,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Assault Attack",
+    "child": "Parry",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Parry",
+    "child": "Defense",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Defense",
+    "child": "Fareth",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Fareth",
+    "child": "Aftershield",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Vii Provoke",
+    "child": "Rage Sword",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Rage Sword",
+    "child": "Binding Strike",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Rage Sword",
+    "child": "Sonic Thrust",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Binding Strike",
+    "child": "Knight Will",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Knight Will",
+    "child": "Blink Sword",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Sonic Thrust",
+    "child": "Revenir",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Knight's Stance",
+    "child": "Knight Pledge",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Knight's Remedy",
+    "child": "Knight's Stance",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 16
+ },
+ "Magic_Blade_Skill": {
+  "nodes": [
+   {
+    "name": "Dual Bringer",
+    "col": 4,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.96
+   },
+   {
+    "name": "Enchant Sword",
+    "col": 2,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Enchanted Burst",
+    "col": 3,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Magic Warrior Mastery",
+    "col": 0,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Teleport",
+    "col": 1,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Float Dash",
+    "col": 3,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Siphon Barrier",
+    "col": 0,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Element Slash",
+    "col": 1,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Resonance",
+    "col": 2,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Siphon Recall",
+    "col": 2,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.92
+   },
+   {
+    "name": "Ether Flare",
+    "col": 0,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Union Sword",
+    "col": 4,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Enchanted Spell",
+    "col": 3,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.93
+   },
+   {
+    "name": "Conversion",
+    "col": 1,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Magic Skin",
+    "col": 4,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Magic Warrior Mastery",
+    "child": "Conversion",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Conversion",
+    "child": "Resonance",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Resonance",
+    "child": "Enchanted Spell",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Enchanted Spell",
+    "child": "Dual Bringer",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Ether Flare",
+    "child": "Element Slash",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Element Slash",
+    "child": "Enchant Sword",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Enchant Sword",
+    "child": "Enchanted Burst",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Enchanted Burst",
+    "child": "Union Sword",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Siphon Barrier",
+    "child": "Teleport",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Teleport",
+    "child": "Siphon Recall",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Siphon Recall",
+    "child": "Float Dash",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Float Dash",
+    "child": "Magic Skin",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 16
+ },
+ "Magic_Skill": {
+  "nodes": [
+   {
+    "name": "Spell Calibration",
+    "col": 4,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.67
+   },
+   {
+    "name": "MP Charge",
+    "col": 0,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Magic: Wall",
+    "col": 1,
+    "row": 2,
+    "how": "ocr-weak",
+    "score": 0.53
+   },
+   {
+    "name": "Magic: Storm",
+    "col": 3,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.73
+   },
+   {
+    "name": "Magic Mastery",
+    "col": 0,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Magic: Blast",
+    "col": 2,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.86
+   },
+   {
+    "name": "Magic: Laser",
+    "col": 6,
+    "row": 1,
+    "how": "ocr",
+    "score": 0.92
+   },
+   {
+    "name": "Magic Knife",
+    "col": 2,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.92
+   },
+   {
+    "name": "Qadal",
+    "col": 3,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.89
+   },
+   {
+    "name": "Magic: Magic Cannon",
+    "col": 5,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.88
+   },
+   {
+    "name": "Power Wave",
+    "col": 3,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Magic: Burst",
+    "col": 4,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.92
+   },
+   {
+    "name": "Magic: Arrows",
+    "col": 0,
+    "row": 1,
+    "how": "ocr",
+    "score": 0.74
+   },
+   {
+    "name": "Chain Cast",
+    "col": 2,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Magic: Lances",
+    "col": 2,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.67
+   },
+   {
+    "name": "Magic: Crash",
+    "col": 6,
+    "row": 3,
+    "how": "ocr",
+    "score": 0.89
+   },
+   {
+    "name": "Chronos Shift",
+    "col": 5,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.93
+   },
+   {
+    "name": "Magic: Javelin",
+    "col": 1,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.78
+   },
+   {
+    "name": "Magic: Impact",
+    "col": 3,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.65
+   },
+   {
+    "name": "Magic: Finale",
+    "col": 4,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.84
+   },
+   {
+    "name": "Rapid Charge",
+    "col": 5,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Maximizer",
+    "col": 4,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Enchanted Barrier",
+    "col": 5,
+    "row": 8,
+    "how": "ocr",
+    "score": 0.92
+   },
+   {
+    "name": "Magic: Guardian Beam",
+    "col": 3,
+    "row": 8,
+    "how": "ocr",
+    "score": 1.0
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Magic: Javelin",
+    "child": "Magic: Lances",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Magic: Lances",
+    "child": "Magic: Impact",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Magic: Impact",
+    "child": "Magic: Finale",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Magic: Finale",
+    "child": "Chronos Shift",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Magic: Finale",
+    "child": "Magic: Laser",
+    "required_level": 5,
+    "sources": [
+     "ocr"
+    ],
+    "status": "unverified",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Magic: Arrows",
+    "child": "Magic: Javelin",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Magic: Arrows",
+    "child": "Magic: Wall",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Magic: Wall",
+    "child": "Magic: Blast",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Magic: Blast",
+    "child": "Magic: Storm",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Magic: Storm",
+    "child": "Magic: Burst",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Magic: Storm",
+    "child": "Magic: Crash",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Magic: Burst",
+    "child": "Magic: Magic Cannon",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Magic Mastery",
+    "child": "Magic Knife",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Magic Knife",
+    "child": "Qadal",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Qadal",
+    "child": "Magic: Crash",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Qadal",
+    "child": "Spell Calibration",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Spell Calibration",
+    "child": "Magic: Crash",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "MP Charge",
+    "child": "Chain Cast",
+    "required_level": 5,
+    "sources": [
+     "ocr"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Chain Cast",
+    "child": "Power Wave",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Power Wave",
+    "child": "Maximizer",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Maximizer",
+    "child": "MP Charge",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Maximizer",
+    "child": "Rapid Charge",
+    "required_level": 5,
+    "sources": [
+     "ocr"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Maximizer",
+    "child": "Enchanted Barrier",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Rapid Charge",
+    "child": "Chain Cast",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 26
+ },
+ "Martial_Skill": {
+  "nodes": [
+   {
+    "name": "Smash",
+    "col": 0,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.67
+   },
+   {
+    "name": "Chariot",
+    "col": 4,
+    "row": 1,
+    "how": "ocr",
+    "score": 0.93
+   },
+   {
+    "name": "Flash Blink",
+    "col": 5,
+    "row": 5,
+    "how": "ocr",
+    "score": 0.76
+   },
+   {
+    "name": "Mountain Press",
+    "col": 6,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Energy Control",
+    "col": 6,
+    "row": 6,
+    "how": "ocr",
+    "score": 0.74
+   },
+   {
+    "name": "MS: Asura Aura",
+    "col": 5,
+    "row": 3,
+    "how": "ocr",
+    "score": 0.67
+   },
+   {
+    "name": "Martial Mastery",
+    "col": 0,
+    "row": 6,
+    "how": "ocr",
+    "score": 0.97
+   },
+   {
+    "name": "Martial Discipline",
+    "col": 3,
+    "row": 6,
+    "how": "ocr",
+    "score": 0.97
+   },
+   {
+    "name": "Rush",
+    "col": 4,
+    "row": 3,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Fae Abstract Arms",
+    "col": 5,
+    "row": 1,
+    "how": "ocr",
+    "score": 0.7
+   },
+   {
+    "name": "Spin Sweep",
+    "col": 6,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.71
+   },
+   {
+    "name": "Sonic Wave",
+    "col": 1,
+    "row": 3,
+    "how": "ocr",
+    "score": 0.74
+   },
+   {
+    "name": "Shell Break",
+    "col": 2,
+    "row": 1,
+    "how": "ocr",
+    "score": 0.9
+   },
+   {
+    "name": "Chakra",
+    "col": 4,
+    "row": 6,
+    "how": "ocr",
+    "score": 0.57
+   },
+   {
+    "name": "Heavy Smash",
+    "col": 3,
+    "row": 1,
+    "how": "ocr",
+    "score": 0.92
+   },
+   {
+    "name": "Triple Kick",
+    "col": 3,
+    "row": 3,
+    "how": "ocr",
+    "score": 0.92
+   },
+   {
+    "name": "Earthbind",
+    "col": 2,
+    "row": 3,
+    "how": "ocr",
+    "score": 0.72
+   },
+   {
+    "name": "Bash",
+    "col": 1,
+    "row": 1,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Aggravate",
+    "col": 0,
+    "row": 8,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Strong Chase Attack",
+    "col": 2,
+    "row": 8,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Slide",
+    "col": 3,
+    "row": 9,
+    "how": "ocr",
+    "score": 0.77
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Bash",
+    "child": "Shell Break",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Shell Break",
+    "child": "Heavy Smash",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Heavy Smash",
+    "child": "Chariot",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Chariot",
+    "child": "Mountain Press",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Chariot",
+    "child": "Fae Abstract Arms",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Smash",
+    "child": "Bash",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Smash",
+    "child": "Sonic Wave",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Sonic Wave",
+    "child": "Earthbind",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Earthbind",
+    "child": "Triple Kick",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Triple Kick",
+    "child": "Rush",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Triple Kick",
+    "child": "Flash Blink",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Rush",
+    "child": "MS: Asura Aura",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Rush",
+    "child": "Spin Sweep",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Martial Mastery",
+    "child": "Martial Discipline",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Martial Discipline",
+    "child": "Flash Blink",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Martial Discipline",
+    "child": "Chakra",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Chakra",
+    "child": "Energy Control",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Aggravate",
+    "child": "Strong Chase Attack",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 23
+ },
+ "Minstrel_Skill": {
+  "nodes": [
+   {
+    "name": "Fantasy Song",
+    "col": 2,
+    "row": 3,
+    "how": "ocr",
+    "score": 0.83
+   },
+   {
+    "name": "Beat Blast",
+    "col": 2,
+    "row": 5,
+    "how": "order",
+    "score": 1.0
+   },
+   {
+    "name": "Sound Veil",
+    "col": 3,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.86
+   },
+   {
+    "name": "Ad-lib",
+    "col": 2,
+    "row": 7,
+    "how": "ocr",
+    "score": 0.53
+   },
+   {
+    "name": "Passion Song",
+    "col": 3,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Fairy Song",
+    "col": 1,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Life Song",
+    "col": 1,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.78
+   },
+   {
+    "name": "Healing Song",
+    "col": 0,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Wisdom Song",
+    "col": 3,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Battle Anthem",
+    "col": 3,
+    "row": 6,
+    "how": "ocr",
+    "score": 0.9
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Healing Song",
+    "child": "Fairy Song",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Healing Song",
+    "child": "Life Song",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Fairy Song",
+    "child": "Wisdom Song",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Life Song",
+    "child": "Fantasy Song",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Life Song",
+    "child": "Beat Blast",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Beat Blast",
+    "child": "Sound Veil",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Beat Blast",
+    "child": "Battle Anthem",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 11
+ },
+ "Mononofu_Skill": {
+  "nodes": [
+   {
+    "name": "Nukiuchi Sennosen",
+    "col": 5,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Zantei Settetsu",
+    "col": 3,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Garyou Tensei",
+    "col": 4,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Triple Thrust",
+    "col": 2,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Tenryu Ransei",
+    "col": 4,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Hasso Happa",
+    "col": 3,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Meikyo Shisui",
+    "col": 2,
+    "row": 6,
+    "how": "ocr",
+    "score": 0.92
+   },
+   {
+    "name": "Magadachi",
+    "col": 2,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Two-Handed",
+    "col": 1,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Pulse Blade",
+    "col": 1,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Kasumisetsu Getsuka",
+    "col": 5,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Shadowless Slash",
+    "col": 5,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Shukuchi",
+    "col": 3,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.76
+   },
+   {
+    "name": "Bushido",
+    "col": 0,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.78
+   },
+   {
+    "name": "Pommel Strike",
+    "col": 0,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.96
+   },
+   {
+    "name": "Issen",
+    "col": 0,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.89
+   },
+   {
+    "name": "Dauntless",
+    "col": 5,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Kairiki Ranshin",
+    "col": 4,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Gust",
+    "col": 3,
+    "row": 8,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Bouncing Blade",
+    "col": 3,
+    "row": 10,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Super Gust",
+    "col": 5,
+    "row": 8,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Zephyr Rush",
+    "col": 4,
+    "row": 8,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Auspicious Wind",
+    "col": 2,
+    "row": 8,
+    "how": "ocr",
+    "score": 0.93
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Issen",
+    "child": "Pulse Blade",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Pulse Blade",
+    "child": "Triple Thrust",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Triple Thrust",
+    "child": "Hasso Happa",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Hasso Happa",
+    "child": "Tenryu Ransei",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Hasso Happa",
+    "child": "Garyou Tensei",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Tenryu Ransei",
+    "child": "Kasumisetsu Getsuka",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Pommel Strike",
+    "child": "Magadachi",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Magadachi",
+    "child": "Zantei Settetsu",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Zantei Settetsu",
+    "child": "Tenryu Ransei",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Garyou Tensei",
+    "child": "Shadowless Slash",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Bushido",
+    "child": "Shukuchi",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Bushido",
+    "child": "Two-Handed",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Shukuchi",
+    "child": "Nukiuchi Sennosen",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Two-Handed",
+    "child": "Meikyo Shisui",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Meikyo Shisui",
+    "child": "Kairiki Ranshin",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Meikyo Shisui",
+    "child": "Auspicious Wind",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Kairiki Ranshin",
+    "child": "Dauntless",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Auspicious Wind",
+    "child": "Gust",
+    "required_level": 5,
+    "sources": [
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Auspicious Wind",
+    "child": "Super Gust",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Gust",
+    "child": "Zephyr Rush",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": true
+   },
+   {
+    "parent": "Zephyr Rush",
+    "child": "Super Gust",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": true
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 25
+ },
+ "Necromancer_Skill": {
+  "nodes": [
+   {
+    "name": "Harvest",
+    "col": 2,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Blood Siphon",
+    "col": 2,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Skeleton Call",
+    "col": 2,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.92
+   },
+   {
+    "name": "Demonic Pact",
+    "col": 3,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Skull Shaker",
+    "col": 2,
+    "row": 6,
+    "how": "ocr",
+    "score": 0.91
+   },
+   {
+    "name": "Phantom Missile",
+    "col": 1,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Hazard Strike",
+    "col": 3,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Tomb",
+    "col": 0,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Fine Shovel",
+    "col": 1,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.95
+   },
+   {
+    "name": "Grave Digger",
+    "col": 0,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Opportunist",
+    "col": 3,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Soul Stream",
+    "col": 3,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.95
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Phantom Missile",
+    "child": "Blood Siphon",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Blood Siphon",
+    "child": "Soul Stream",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Grave Digger",
+    "child": "Phantom Missile",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Grave Digger",
+    "child": "Skeleton Call",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Grave Digger",
+    "child": "Fine Shovel",
+    "required_level": 5,
+    "sources": [
+     "ocr"
+    ],
+    "status": "unverified",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Grave Digger",
+    "child": "Harvest",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Skeleton Call",
+    "child": "Demonic Pact",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Fine Shovel",
+    "child": "Harvest",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Harvest",
+    "child": "Opportunist",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Opportunist",
+    "child": "Fine Shovel",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Tomb",
+    "child": "Skull Shaker",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Skull Shaker",
+    "child": "Hazard Strike",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 13
+ },
+ "Partisan_Skill": {
+  "nodes": [
+   {
+    "name": "Survival Instinct",
+    "col": 2,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.94
+   },
+   {
+    "name": "Dragon Tooth",
+    "col": 2,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.92
+   },
+   {
+    "name": "Boomerang III",
+    "col": 2,
+    "row": 0,
+    "how": "ocr-weak",
+    "score": 0.82
+   },
+   {
+    "name": "Healing Shot",
+    "col": 0,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Frontliner Il",
+    "col": 1,
+    "row": 6,
+    "how": "ocr-weak",
+    "score": 0.88
+   },
+   {
+    "name": "Boomerang II",
+    "col": 1,
+    "row": 0,
+    "how": "ocr-weak",
+    "score": 0.86
+   },
+   {
+    "name": "Boomerang",
+    "col": 0,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Arrow Sharpening",
+    "col": 1,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Frontliner",
+    "col": 0,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Boomerang",
+    "child": "Boomerang II",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Boomerang II",
+    "child": "Boomerang III",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Healing Shot",
+    "child": "Arrow Sharpening",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Arrow Sharpening",
+    "child": "Survival Instinct",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Frontliner",
+    "child": "Frontliner Il",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": true
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 10
+ },
+ "Phalanx_Skill": {
+  "nodes": [
+   {
+    "name": "Survival Armor",
+    "col": 0,
+    "row": 6,
+    "how": "ocr",
+    "score": 0.96
+   },
+   {
+    "name": "Rampart",
+    "col": 1.5,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Mighty Charge",
+    "col": 2.5,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Assault Lance",
+    "col": 1.5,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Shield Lancer",
+    "col": 0,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Fatebreaker",
+    "col": 2.5,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Sharp Riposte",
+    "col": 1,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Dragon Leap",
+    "col": 1.5,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Revolving Shields",
+    "col": 2.5,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Shield Lancer",
+    "child": "Sharp Riposte",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Sharp Riposte",
+    "child": "Dragon Leap",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Sharp Riposte",
+    "child": "Revolving Shields",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Sharp Riposte",
+    "child": "Assault Lance",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Assault Lance",
+    "child": "Mighty Charge",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Survival Armor",
+    "child": "Rampart",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Rampart",
+    "child": "Fatebreaker",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 10
+ },
+ "Priest_Skill": {
+  "nodes": [
+   {
+    "name": "Holy Light",
+    "col": 1,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Ether Barrier",
+    "col": 2,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.93
+   },
+   {
+    "name": "Gloria",
+    "col": 1,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.83
+   },
+   {
+    "name": "Enhance Bless",
+    "col": 2,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Nemesis",
+    "col": 3,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Holy Fist",
+    "col": 0,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Holy Book",
+    "col": 2,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Holy Grace",
+    "col": 4,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Sacred Teachings",
+    "col": 4,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Royal Heal",
+    "col": 3,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.89
+   },
+   {
+    "name": "Aspis Soul",
+    "col": 4,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.95
+   },
+   {
+    "name": "Exorcism",
+    "col": 1,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Bless",
+    "col": 0,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Staff Thrust",
+    "col": 0,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Prayer",
+    "col": 3,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Bless",
+    "child": "Gloria",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Gloria",
+    "child": "Enhance Bless",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Enhance Bless",
+    "child": "Royal Heal",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Enhance Bless",
+    "child": "Sacred Teachings",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Royal Heal",
+    "child": "Sacred Teachings",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": true
+   },
+   {
+    "parent": "Holy Fist",
+    "child": "Holy Light",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Holy Light",
+    "child": "Ether Barrier",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Holy Light",
+    "child": "Exorcism",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Ether Barrier",
+    "child": "Prayer",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Prayer",
+    "child": "Aspis Soul",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Exorcism",
+    "child": "Holy Book",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Holy Book",
+    "child": "Nemesis",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Nemesis",
+    "child": "Holy Grace",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 16
+ },
+ "Shield_Skill": {
+  "nodes": [
+   {
+    "name": "Guard Strike",
+    "col": 3,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Shield Cannon",
+    "col": 2,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Shield Mastery",
+    "col": 0,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Guardian",
+    "col": 3,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Magical Shield",
+    "col": 2,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.96
+   },
+   {
+    "name": "Shield Bash",
+    "col": 1,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.91
+   },
+   {
+    "name": "Aegis",
+    "col": 1,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Shield Uppercut",
+    "col": 1,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Dual Shields",
+    "col": 2,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.96
+   },
+   {
+    "name": "Force Shield",
+    "col": 1,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Belagerung",
+    "col": 4,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Shield Repair",
+    "col": 3,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Protection",
+    "col": 0,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Shield Bash",
+    "child": "Shield Cannon",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Shield Cannon",
+    "child": "Guard Strike",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Shield Cannon",
+    "child": "Shield Mastery",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Guard Strike",
+    "child": "Shield Bash",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Guard Strike",
+    "child": "Force Shield",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Guard Strike",
+    "child": "Shield Uppercut",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Force Shield",
+    "child": "Magical Shield",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Shield Uppercut",
+    "child": "Dual Shields",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Dual Shields",
+    "child": "Shield Repair",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Shield Repair",
+    "child": "Belagerung",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Protection",
+    "child": "Aegis",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Aegis",
+    "child": "Guardian",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 14
+ },
+ "Shot_Skill": {
+  "nodes": [
+   {
+    "name": "Paralysis Shot",
+    "col": 2,
+    "row": 5,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Fra Quick Loader",
+    "col": 6,
+    "row": 3,
+    "how": "icon",
+    "score": 0.85
+   },
+   {
+    "name": "Moeba Shot",
+    "col": 1,
+    "row": 5,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Smoke Dust",
+    "col": 3,
+    "row": 5,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Arrow Rain",
+    "col": 2,
+    "row": 3,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Bullseye",
+    "col": 1,
+    "row": 3,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Snipe",
+    "col": 3,
+    "row": 1,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Piercing Shot",
+    "col": 5,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Parabola Cannon",
+    "col": 6,
+    "row": 5,
+    "how": "ocr",
+    "score": 0.88
+   },
+   {
+    "name": "Retrograde Shot",
+    "col": 5,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.79
+   },
+   {
+    "name": "Cross Fire",
+    "col": 4,
+    "row": 3,
+    "how": "ocr",
+    "score": 0.91
+   },
+   {
+    "name": "Arm Break",
+    "col": 4,
+    "row": 5,
+    "how": "ocr",
+    "score": 0.72
+   },
+   {
+    "name": "Twin Storm",
+    "col": 5,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.83
+   },
+   {
+    "name": "Vanquisher",
+    "col": 6,
+    "row": 1,
+    "how": "ocr",
+    "score": 0.91
+   },
+   {
+    "name": "Power Shot",
+    "col": 0,
+    "row": 3,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Spread Shot",
+    "col": 5,
+    "row": 6,
+    "how": "ocr",
+    "score": 0.79
+   },
+   {
+    "name": "Quick Draw",
+    "col": 3,
+    "row": 7,
+    "how": "ocr",
+    "score": 0.77
+   },
+   {
+    "name": "Long Range",
+    "col": 2,
+    "row": 7,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Shot Mastery",
+    "col": 0,
+    "row": 7,
+    "how": "ocr",
+    "score": 0.86
+   },
+   {
+    "name": "Fatal Shot",
+    "col": 3,
+    "row": 10,
+    "how": "ocr",
+    "score": 0.82
+   },
+   {
+    "name": "Sneak Attack",
+    "col": 1,
+    "row": 9,
+    "how": "ocr",
+    "score": 0.92
+   },
+   {
+    "name": "Decoy Shot",
+    "col": 4,
+    "row": 7,
+    "how": "ocr",
+    "score": 0.83
+   },
+   {
+    "name": "Element Starter",
+    "col": 6,
+    "row": 7,
+    "how": "ocr",
+    "score": 0.88
+   },
+   {
+    "name": "Hunting Buddy",
+    "col": 4,
+    "row": 9,
+    "how": "ocr",
+    "score": 0.74
+   },
+   {
+    "name": "Samurai Archery",
+    "col": 5,
+    "row": 8,
+    "how": "ocr",
+    "score": 0.7
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Snipe",
+    "child": "Piercing Shot",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Snipe",
+    "child": "Vanquisher",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Twin Storm",
+    "child": "Snipe",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Power Shot",
+    "child": "Bullseye",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Power Shot",
+    "child": "Moeba Shot",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Bullseye",
+    "child": "Snipe",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Bullseye",
+    "child": "Arrow Rain",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Arrow Rain",
+    "child": "Cross Fire",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Cross Fire",
+    "child": "Twin Storm",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Cross Fire",
+    "child": "Fra Quick Loader",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Cross Fire",
+    "child": "Retrograde Shot",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Moeba Shot",
+    "child": "Paralysis Shot",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Paralysis Shot",
+    "child": "Smoke Dust",
+    "required_level": 5,
+    "sources": [
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Paralysis Shot",
+    "child": "Arm Break",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Smoke Dust",
+    "child": "Arm Break",
+    "required_level": 5,
+    "sources": [
+     "ocr"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Arm Break",
+    "child": "Parabola Cannon",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Arm Break",
+    "child": "Spread Shot",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Shot Mastery",
+    "child": "Long Range",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Shot Mastery",
+    "child": "Samurai Archery",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Shot Mastery",
+    "child": "Sneak Attack",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Long Range",
+    "child": "Quick Draw",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Long Range",
+    "child": "Samurai Archery",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Quick Draw",
+    "child": "Decoy Shot",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Quick Draw",
+    "child": "Samurai Archery",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Decoy Shot",
+    "child": "Element Starter",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Sneak Attack",
+    "child": "Samurai Archery",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Sneak Attack",
+    "child": "Hunting Buddy",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Fatal Shot",
+    "child": "Sneak Attack",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 27
+ },
+ "Sprite_Skill": {
+  "nodes": [
+   {
+    "name": "Auto-Device",
+    "col": 0,
+    "row": 3,
+    "how": "ocr",
+    "score": 0.85
+   },
+   {
+    "name": "Express Aid",
+    "col": 1,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.85
+   },
+   {
+    "name": "Sprite Upgrade",
+    "col": 4,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Enhance",
+    "col": 2,
+    "row": 3,
+    "how": "ocr",
+    "score": 0.67
+   },
+   {
+    "name": "Astral Lance",
+    "col": 2,
+    "row": 5,
+    "how": "ocr",
+    "score": 0.58
+   },
+   {
+    "name": "Sprite Shield",
+    "col": 3,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.83
+   },
+   {
+    "name": "Stabiliz",
+    "col": 3,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.8
+   },
+   {
+    "name": "Resurrection",
+    "col": 3,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Counterforce",
+    "col": 1,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.8
+   },
+   {
+    "name": "Magic Vulcan",
+    "col": 3,
+    "row": 6,
+    "how": "ocr",
+    "score": 0.92
+   },
+   {
+    "name": "Cursed Altar",
+    "col": 4,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Micro Heal",
+    "col": 2,
+    "row": 1,
+    "how": "ocr",
+    "score": 0.78
+   },
+   {
+    "name": "Slash Reaper",
+    "col": 3,
+    "row": 8,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Faux Weapon",
+    "col": 2,
+    "row": 8,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Terrawrym",
+    "col": 1,
+    "row": 8,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Ignition",
+    "col": 0,
+    "row": 8,
+    "how": "ocr",
+    "score": 0.93
+   },
+   {
+    "name": "Lebenglanz",
+    "col": 4,
+    "row": 8,
+    "how": "ocr",
+    "score": 1.0
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Micro Heal",
+    "child": "Resurrection",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Express Aid",
+    "child": "Micro Heal",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Express Aid",
+    "child": "Enhance",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Stabiliz",
+    "child": "Sprite Upgrade",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Auto-Device",
+    "child": "Express Aid",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Auto-Device",
+    "child": "Counterforce",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Enhance",
+    "child": "Stabiliz",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Enhance",
+    "child": "Sprite Shield",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Counterforce",
+    "child": "Astral Lance",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Astral Lance",
+    "child": "Magic Vulcan",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Magic Vulcan",
+    "child": "Cursed Altar",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Ignition",
+    "child": "Terrawrym",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Terrawrym",
+    "child": "Faux Weapon",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Faux Weapon",
+    "child": "Slash Reaper",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Slash Reaper",
+    "child": "Lebenglanz",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 19
+ },
+ "Support_Skill": {
+  "nodes": [
+   {
+    "name": "Quick Motion",
+    "col": 4,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.85
+   },
+   {
+    "name": "Heal",
+    "col": 4,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.86
+   },
+   {
+    "name": "Mini Heal",
+    "col": 1,
+    "row": 0,
+    "how": "ocr",
+    "score": 0.82
+   },
+   {
+    "name": "Immunity",
+    "col": 3,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.93
+   },
+   {
+    "name": "Tis High Cycle",
+    "col": 3,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.83
+   },
+   {
+    "name": "Brave Aura",
+    "col": 2,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Recovery",
+    "col": 2,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "First Aid",
+    "col": 0,
+    "row": 1,
+    "how": "ocr",
+    "score": 0.9
+   },
+   {
+    "name": "Mana Recharge",
+    "col": 1,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Magic Barrier",
+    "col": 2,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Fast Reaction",
+    "col": 4,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Life Recovery",
+    "col": 1,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.84
+   },
+   {
+    "name": "Sanctuary",
+    "col": 3,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Mini Heal",
+    "child": "Recovery",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Mini Heal",
+    "child": "Sanctuary",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Recovery",
+    "child": "Sanctuary",
+    "required_level": null,
+    "sources": [
+     "screenshot"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Sanctuary",
+    "child": "Heal",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Life Recovery",
+    "child": "Brave Aura",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Brave Aura",
+    "child": "Tis High Cycle",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Tis High Cycle",
+    "child": "Quick Motion",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Mana Recharge",
+    "child": "Magic Barrier",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Magic Barrier",
+    "child": "Immunity",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Immunity",
+    "child": "Fast Reaction",
+    "required_level": null,
+    "sources": [
+     "minimap"
+    ],
+    "status": "unverified",
+    "route": "straight",
+    "direction_conflict": false
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 14
+ },
+ "Survival_Skill": {
+  "nodes": [
+   {
+    "name": "HP Boost",
+    "col": 2,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "EXP Gain UP",
+    "col": 0,
+    "row": 3,
+    "how": "ocr",
+    "score": 0.88
+   },
+   {
+    "name": "Safe Rest",
+    "col": 1,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.75
+   },
+   {
+    "name": "MP Boost",
+    "col": 2,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Sober Analysis",
+    "col": 2,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Play Dead",
+    "col": 0,
+    "row": 1,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Drop Rate UP",
+    "col": 0,
+    "row": 5,
+    "how": "ocr",
+    "score": 0.69
+   },
+   {
+    "name": "Short Rest",
+    "col": 1,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.83
+   },
+   {
+    "name": "Fighter's High",
+    "col": 2,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Safe Rest",
+    "child": "HP Boost",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Safe Rest",
+    "child": "Fighter's High",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Short Rest",
+    "child": "MP Boost",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Short Rest",
+    "child": "Sober Analysis",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 10
+ },
+ "Wizard_Skill": {
+  "nodes": [
+   {
+    "name": "Stone Barrier",
+    "col": 3,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.79
+   },
+   {
+    "name": "Meteor Strike",
+    "col": 3,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Sorcery Guide",
+    "col": 4,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Mana Crystal",
+    "col": 1,
+    "row": 4,
+    "how": "ocr",
+    "score": 0.96
+   },
+   {
+    "name": "Magic Research",
+    "col": 5,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Advanced Familia",
+    "col": 4,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Shift",
+    "col": 5,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Blizzard",
+    "col": 2,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Overlimit",
+    "col": 3,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Cast Mastery",
+    "col": 0,
+    "row": 6,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Kitty's Treasure",
+    "col": 5,
+    "row": 4,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Imperial Ray",
+    "col": 4,
+    "row": 2,
+    "how": "ocr",
+    "score": 0.91
+   },
+   {
+    "name": "Crystal Laser",
+    "col": 2,
+    "row": 6,
+    "how": "ocr",
+    "score": 0.96
+   },
+   {
+    "name": "Lightning",
+    "col": 2,
+    "row": 0,
+    "how": "ocr",
+    "score": 1.0
+   },
+   {
+    "name": "Familia",
+    "col": 0,
+    "row": 2,
+    "how": "ocr",
+    "score": 1.0
+   }
+  ],
+  "edges": [
+   {
+    "parent": "Familia",
+    "child": "Lightning",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Familia",
+    "child": "Blizzard",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Familia",
+    "child": "Mana Crystal",
+    "required_level": 5,
+    "sources": [
+     "minimap",
+     "ocr",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Blizzard",
+    "child": "Meteor Strike",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Meteor Strike",
+    "child": "Imperial Ray",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Imperial Ray",
+    "child": "Magic Research",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Mana Crystal",
+    "child": "Stone Barrier",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Mana Crystal",
+    "child": "Crystal Laser",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "elbow",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Stone Barrier",
+    "child": "Advanced Familia",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Advanced Familia",
+    "child": "Kitty's Treasure",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Crystal Laser",
+    "child": "Overlimit",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Overlimit",
+    "child": "Sorcery Guide",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   },
+   {
+    "parent": "Sorcery Guide",
+    "child": "Shift",
+    "required_level": null,
+    "sources": [
+     "minimap",
+     "screenshot"
+    ],
+    "status": "confirmed",
+    "route": "straight",
+    "direction_conflict": false
+   }
+  ],
+  "unplaced": [],
+  "extras": [],
+  "screenshots": 16
+ }
+}

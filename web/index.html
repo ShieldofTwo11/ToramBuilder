@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Plan and share Toram builds locally in your browser with read-only skill trees, point summaries, and portable build codes.">
+  <title>Toram Build Studio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="config.js"></script>
+  <script defer src="js/share.js"></script>
+  <script defer src="js/store.js"></script>
+  <script defer src="js/tree.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#builder">Skip to builder</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="Toram Build Studio home">
+        <span class="brand-mark" aria-hidden="true">TB</span>
+        <span><strong>Toram Build Studio</strong><small>Plan locally. Share freely.</small></span>
+      </a>
+      <div class="header-actions">
+        <span class="local-badge"><span aria-hidden="true">●</span> Browser-local builds</span>
+        <button class="button secondary" id="download-button" type="button">Download for Windows</button>
+      </div>
+    </div>
+  </header>
+
+  <noscript><div class="noscript">JavaScript is required to browse the catalogue and manage local builds. No data is sent to a server.</div></noscript>
+  <div class="loading-banner" id="loading-banner" role="status">Loading the generated skill catalogue…</div>
+
+  <div class="page-shell" id="builder">
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">OFFLINE-FRIENDLY BUILD PLANNER</p>
+        <h1 id="page-title">Your next build, mapped out.</h1>
+        <p>Explore read-only skill trees, plan your levels and stats, then share a portable snapshot. Your builds never leave this browser unless you export them.</p>
+      </div>
+      <button class="button primary new-build-trigger" type="button">Create a build</button>
+    </section>
+
+    <div class="app-layout">
+      <aside class="panel build-sidebar" aria-labelledby="builds-heading">
+        <div class="panel-heading">
+          <div><p class="section-kicker">YOUR COLLECTION</p><h2 id="builds-heading">Local builds</h2></div>
+          <button class="icon-button new-build-trigger" type="button" aria-label="Create a new build" title="Create a new build">+</button>
+        </div>
+        <p class="muted small">Saved automatically in this browser.</p>
+        <div class="build-list" id="build-list" aria-label="Your local builds"></div>
+        <div class="empty-state" id="builds-empty">
+          <span class="empty-icon" aria-hidden="true">◇</span>
+          <strong>No builds yet</strong>
+          <p>Create one to start allocating levels, or browse the catalogue below.</p>
+        </div>
+        <button class="button primary full-width new-build-trigger" type="button">New build</button>
+        <button class="button ghost full-width" id="browse-button" type="button">Browse without a build</button>
+        <div class="sidebar-divider"></div>
+        <h3 class="sidebar-subheading">Transfer a build</h3>
+        <button class="button secondary full-width" id="import-code-button" type="button">Open share code…</button>
+        <button class="button ghost full-width" id="import-json-button" type="button">Import JSON</button>
+        <input id="import-file-input" type="file" accept=".json,.toram.json,application/json" hidden>
+        <p class="muted tiny">Share codes and JSON files contain build data only. They are not encrypted.</p>
+      </aside>
+
+      <main class="main-column">
+        <section class="panel build-panel" aria-labelledby="build-title">
+          <div class="build-heading-row">
+            <div>
+              <p class="section-kicker">BUILD OVERVIEW</p>
+              <h2 id="build-title">Catalogue browser</h2>
+              <p class="muted small" id="build-subtitle">Select a build to enable planning controls.</p>
+            </div>
+            <div class="build-actions">
+              <span class="save-state" id="save-state" role="status"></span>
+              <button class="button secondary" id="share-build-button" type="button" disabled>Copy share code</button>
+              <button class="button secondary" id="export-json-button" type="button" disabled>Export JSON</button>
+              <button class="button danger-ghost" id="delete-build-button" type="button" disabled>Delete build</button>
+            </div>
+          </div>
+
+          <form id="build-form" autocomplete="off">
+            <fieldset id="build-fields" disabled>
+              <div class="build-fields-grid">
+                <label class="field field-wide">Build name
+                  <input id="build-name" data-field="name" type="text" maxlength="120" placeholder="e.g. Magic cannon" required>
+                </label>
+                <label class="field">Character name
+                  <input id="character-name" data-field="character_name" type="text" maxlength="120" placeholder="Optional">
+                </label>
+                <label class="field">Status
+                  <select id="build-status" data-field="status">
+                    <option>In Progress</option>
+                    <option>Experimental</option>
+                    <option>Complete</option>
+                  </select>
+                </label>
+                <label class="field">Available skill points
+                  <input id="available-sp" data-field="available_skill_points" type="number" min="0" max="9999" step="1" value="0" inputmode="numeric">
+                </label>
+                <label class="field">Available stat points
+                  <input id="available-stat" data-field="available_stat_points" type="number" min="0" max="9999" step="1" value="0" inputmode="numeric">
+                </label>
+              </div>
+              <p class="field-help">Point totals are your personal inputs, not assumed game maximums. Skill levels cost 1 SP each.</p>
+
+              <details class="stats-section" open>
+                <summary>Stat allocations <span class="muted" id="stats-inline-summary"></span></summary>
+                <div class="stats-grid">
+                  <label class="stat-field"><span>STR</span><input data-stat="STR" type="number" min="0" max="9999" step="1" value="0" inputmode="numeric" aria-label="STR allocation"></label>
+                  <label class="stat-field"><span>INT</span><input data-stat="INT" type="number" min="0" max="9999" step="1" value="0" inputmode="numeric" aria-label="INT allocation"></label>
+                  <label class="stat-field"><span>VIT</span><input data-stat="VIT" type="number" min="0" max="9999" step="1" value="0" inputmode="numeric" aria-label="VIT allocation"></label>
+                  <label class="stat-field"><span>AGI</span><input data-stat="AGI" type="number" min="0" max="9999" step="1" value="0" inputmode="numeric" aria-label="AGI allocation"></label>
+                  <label class="stat-field"><span>DEX</span><input data-stat="DEX" type="number" min="0" max="9999" step="1" value="0" inputmode="numeric" aria-label="DEX allocation"></label>
+                  <label class="stat-field"><span>CRT</span><input data-stat="CRT" type="number" min="0" max="9999" step="1" value="0" inputmode="numeric" aria-label="CRT allocation"></label>
+                </div>
+              </details>
+              <label class="field notes-field">Notes
+                <textarea id="build-notes" data-field="notes" rows="3" maxlength="50000" placeholder="Equipment ideas, rotation notes, goals…"></textarea>
+              </label>
+            </fieldset>
+          </form>
+
+          <div class="summary-grid" aria-label="Build point summaries">
+            <div class="summary-card" id="sp-summary-card"><span>Skill points</span><strong id="sp-summary">—</strong><small id="sp-remaining">Select a build</small></div>
+            <div class="summary-card" id="stat-summary-card"><span>Stat points</span><strong id="stat-summary">—</strong><small id="stat-remaining">Select a build</small></div>
+            <div class="summary-card"><span>Invested skills</span><strong id="skill-count">—</strong><small id="tree-count">Across your build</small></div>
+          </div>
+          <div class="warning-box" id="build-warnings" hidden></div>
+        </section>
+
+        <section class="panel planner-panel" aria-labelledby="planner-title">
+          <div class="planner-heading">
+            <div><p class="section-kicker">READ-ONLY GAME CATALOGUE</p><h2 id="planner-title">Skill planner</h2></div>
+            <span class="catalogue-version" id="catalogue-version"></span>
+          </div>
+          <div class="planner-grid">
+            <div class="tree-workspace">
+              <div class="tree-toolbar">
+                <label class="tree-picker">Skill tree
+                  <select id="tree-select" disabled><option>Loading…</option></select>
+                </label>
+                <div class="zoom-controls" aria-label="Tree view controls">
+                  <button class="icon-button" id="zoom-out" type="button" aria-label="Zoom out" title="Zoom out">−</button>
+                  <output id="zoom-label" aria-live="off">Fit</output>
+                  <button class="icon-button" id="zoom-in" type="button" aria-label="Zoom in" title="Zoom in">+</button>
+                  <button class="button ghost compact" id="zoom-fit" type="button">Fit</button>
+                </div>
+              </div>
+              <div class="tree-legend">
+                <span><i class="legend-line solid"></i>Confirmed</span>
+                <span><i class="legend-line dashed"></i>Unverified</span>
+                <span class="legend-spacer"></span>
+                <span>Drag to pan · Ctrl + wheel to zoom</span>
+              </div>
+              <div class="tree-canvas" id="tree-canvas"></div>
+              <p class="tree-caption" id="tree-caption">The catalogue is read-only. Select a skill circle to inspect it.</p>
+            </div>
+
+            <aside class="skill-details" aria-label="Skill details">
+              <div class="skill-detail-empty" id="skill-detail-empty">
+                <span class="empty-icon" aria-hidden="true">◎</span>
+                <h3>Select a skill</h3>
+                <p>Choose any node to see its MP cost, weapon information, description, and prerequisites.</p>
+              </div>
+              <div id="skill-detail-content" hidden>
+                <div class="skill-title-row">
+                  <span class="skill-initials" id="detail-initials" aria-hidden="true">?</span>
+                  <div><p class="section-kicker" id="detail-tree"></p><h3 id="detail-name"></h3></div>
+                </div>
+                <div class="level-editor">
+                  <span>Build level</span>
+                  <div class="level-input-row">
+                    <button class="icon-button" id="level-minus" type="button" aria-label="Decrease skill level">−</button>
+                    <label><span class="sr-only">Skill level, 0 to 10</span><input id="skill-level" type="number" min="0" max="10" step="1" value="0" inputmode="numeric" disabled></label>
+                    <button class="icon-button" id="level-plus" type="button" aria-label="Increase skill level">+</button>
+                    <span>/ 10</span>
+                  </div>
+                  <small id="level-edit-hint">Select a local build to edit levels.</small>
+                </div>
+                <dl class="skill-facts">
+                  <div><dt>Type</dt><dd id="detail-type"></dd></div>
+                  <div><dt>MP cost</dt><dd id="detail-mp"></dd></div>
+                  <div><dt>Weapons</dt><dd id="detail-weapons"></dd></div>
+                </dl>
+                <section class="detail-section"><h4>Description</h4><p id="detail-description"></p></section>
+                <section class="detail-section"><h4>Prerequisites <span class="muted">(warnings only)</span></h4><div id="detail-prereqs"></div></section>
+                <section class="detail-section" id="leads-section" hidden><h4>Leads to</h4><ul id="detail-leads"></ul></section>
+                <details class="source-details" id="source-details"><summary>Captured source notes</summary><div id="detail-source-notes"></div></details>
+              </div>
+            </aside>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <section class="privacy-note" aria-label="Privacy and catalogue information">
+      <strong>Local by design.</strong> Builds use browser localStorage. Clearing site data removes them, so keep JSON backups of anything important. The game catalogue is generated data and cannot be edited on this website.
+    </section>
+  </div>
+
+  <footer class="site-footer"><span>Toram Build Studio</span><span id="footer-data-version">Generated catalogue · no game artwork</span></footer>
+
+  <dialog id="new-build-dialog" aria-labelledby="new-build-title">
+    <form id="new-build-form">
+      <div class="dialog-heading"><div><p class="section-kicker">LOCAL BUILD</p><h2 id="new-build-title">Create a build</h2></div><button class="icon-button dialog-close" type="button" aria-label="Close">×</button></div>
+      <label class="field">Build name<input id="new-build-name" type="text" maxlength="120" value="New build" required></label>
+      <label class="field">Character name <span class="muted">(optional)</span><input id="new-character-name" type="text" maxlength="120"></label>
+      <div class="dialog-two-columns">
+        <label class="field">Available skill points<input id="new-available-sp" type="number" min="0" max="9999" step="1" value="0" inputmode="numeric"></label>
+        <label class="field">Available stat points<input id="new-available-stat" type="number" min="0" max="9999" step="1" value="0" inputmode="numeric"></label>
+      </div>
+      <p class="muted small">You can change these values at any time. Nothing is uploaded.</p>
+      <div class="dialog-actions"><button class="button ghost dialog-close" type="button">Cancel</button><button class="button primary" type="submit">Create build</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="share-dialog" class="share-dialog" aria-labelledby="share-title">
+    <div class="dialog-heading"><div><p class="section-kicker">PORTABLE SNAPSHOT</p><h2 id="share-title">Copy share code</h2></div><button class="icon-button dialog-close" type="button" aria-label="Close">×</button></div>
+    <p class="muted">Another player can open this code in Toram Build Studio. It includes build details, stats, notes, and skill levels—not your local browser storage.</p>
+    <label class="field">Share code<textarea id="share-code-output" rows="8" readonly spellcheck="false" placeholder="Generating share code…"></textarea></label>
+    <p class="dialog-status" id="share-status" role="status"></p>
+    <div class="dialog-actions wrap"><button class="button secondary" id="share-export-json-button" type="button">Export JSON</button><button class="button primary" id="copy-code-button" type="button">Copy share code</button></div>
+    <p class="muted tiny">If clipboard access is unavailable, select the code above and copy it manually.</p>
+  </dialog>
+
+  <dialog id="import-dialog" class="share-dialog" aria-labelledby="import-title">
+    <div class="dialog-heading"><div><p class="section-kicker">PORTABLE SNAPSHOT</p><h2 id="import-title">Open share code…</h2></div><button class="icon-button dialog-close" type="button" aria-label="Close">×</button></div>
+    <p class="muted">Paste a complete <strong>TBS1</strong> code. Whitespace and line wrapping are accepted.</p>
+    <label class="field">Share code<textarea id="share-code-input" rows="8" spellcheck="false" placeholder="TBS1.…"></textarea></label>
+    <p class="dialog-status" id="import-status" role="alert"></p>
+    <div class="dialog-actions wrap"><button class="button ghost" id="paste-code-button" type="button">Paste from clipboard</button><button class="button primary" id="open-code-button" type="button">Open share code…</button></div>
+    <p class="muted tiny">Clipboard blocked? Click the text area and paste manually. Re-importing the same shared build asks before replacing it.</p>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
